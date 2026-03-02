@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lure | Luxury Hair & Beauty Experience</title>
+    <meta name="description"
+        content="Experience premium hair and beauty services at exclusively curated salons. Book your appointment for bridal packages, custom cuts, and transformative coloring.">
+    <meta name="theme-color" content="#ffffff">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- LocalBusiness Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HairSalon",
+      "name": "Lure Salon",
+      "image": "https://images.unsplash.com/photo-1521590832167-7bfc17484d20?auto=format&fit=crop&q=80&w=1200",
+      "@id": "https://example.com/",
+      "url": "https://example.com/",
+      "telephone": "+1-212-555-0199",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "400 Luxury Avenue, Suite 10",
+        "addressLocality": "New York",
+        "addressRegion": "NY",
+        "postalCode": "10001",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 40.712776,
+        "longitude": -74.005974
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "09:00",
+        "closes": "19:00"
+      },
+      "priceRange": "$$$$"
+    }
+    </script>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Lure.</a>
+            <nav class="nav-links">
+                <a href="#services">Services</a>
+                <a href="#bridal">Bridal</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#testimonials">Reviews</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="#booking" class="btn btn-primary nav-btn">Book Appointment</a>
+                <button class="menu-toggle" aria-label="Toggle menu" id="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Overlay -->
+        <div class="mobile-menu" id="mobile-menu">
+            <nav class="mobile-nav-links">
+                <a href="#services">Services</a>
+                <a href="#bridal">Bridal</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#testimonials">Reviews</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&q=80&w=1600"
+                alt="Luxury Salon Interior" class="hero-image">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content fade-in-up">
+            <span class="hero-kicker">Welcome to Elegance</span>
+            <h1 class="hero-title">Luxury Hair & Beauty <br> Experience</h1>
+            <p class="hero-subtitle">Elevate your personal style in an oasis of tranquility. Discover the art of premium
+                care designed exclusively for you.</p>
+            <div class="hero-cta">
+                <a href="#booking" class="btn btn-primary btn-large">Reserve Your Time</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section bg-light">
+        <div class="container">
+            <div class="section-header text-center fade-in-up">
+                <h2 class="section-title">Signature Services</h2>
+                <p class="section-desc">Tailored treatments crafted by master stylists using elite, curated products.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card fade-in-up delay-1">
+                    <div class="service-image-container">
+                        <img src="https://images.unsplash.com/photo-1595476108010-b4d1f10d5e43?auto=format&fit=crop&q=80&w=800"
+                            alt="Precision Cutting" class="service-img" loading="lazy">
+                    </div>
+                    <div class="service-content">
+                        <h3>Bespoke Cutting</h3>
+                        <p>Architectural precision tailored to complement your facial structure and lifestyle.</p>
+                        <div class="service-footer">
+                            <span class="price">From $150</span>
+                            <a href="#booking" class="link-forward">Book</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card fade-in-up delay-2">
+                    <div class="service-image-container">
+                        <img src="https://images.unsplash.com/photo-1590159763121-7c913ad1faeb?auto=format&fit=crop&q=80&w=800"
+                            alt="Balayage & Color" class="service-img" loading="lazy">
+                    </div>
+                    <div class="service-content">
+                        <h3>Illuminating Color</h3>
+                        <p>Multi-dimensional balayage, corrective color, and vibrant glossing treatments.</p>
+                        <div class="service-footer">
+                            <span class="price">From $280</span>
+                            <a href="#booking" class="link-forward">Book</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card fade-in-up delay-3">
+                    <div class="service-image-container">
+                        <img src="https://images.unsplash.com/photo-1512496015851-a1dc8a47ca54?auto=format&fit=crop&q=80&w=800"
+                            alt="Hair Treatments" class="service-img" loading="lazy">
+                    </div>
+                    <div class="service-content">
+                        <h3>Revitalizing Therapy</h3>
+                        <p>Deep-conditioning rituals and scalp rejuvenation for luminous, healthy hair.</p>
+                        <div class="service-footer">
+                            <span class="price">From $90</span>
+                            <a href="#booking" class="link-forward">Book</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bridal & Premium Packages -->
+    <section id="bridal" class="section">
+        <div class="container container-sm">
+            <div class="bridal-layout fade-in-up">
+                <div class="bridal-content">
+                    <span class="kicker">The Ultimate Preparation</span>
+                    <h2 class="section-title">Bridal & Premium Packages</h2>
+                    <p class="section-desc">Experience an unforgettable journey to your special day. Our luxury bridal
+                        suites and devoted styling teams ensure absolute perfection and serenity.</p>
+                    <ul class="premium-list">
+                        <li>Exclusive Private Suite Access</li>
+                        <li>Pre-Wedding Consultations & Trials</li>
+                        <li>Champagne & Artisan Refreshments</li>
+                        <li>On-site or Destination Styling</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Inquire for Bridal</a>
+                </div>
+                <div class="bridal-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1519677584237-752f8853252e?auto=format&fit=crop&q=80&w=1000"
+                        alt="Bridal Styling" class="bridal-img" loading="lazy">
+                    <div class="backdrop-accent"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before/After Gallery -->
+    <section id="gallery" class="section bg-light">
+        <div class="container">
+            <div class="section-header text-center fade-in-up">
+                <h2 class="section-title">The Transformations</h2>
+                <p class="section-desc">Witness the mastery of our artisans through selected before and after
+                    highlights.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item fade-in-up delay-1">
+                    <img src="https://images.unsplash.com/photo-1620331311520-246422fd82f9?auto=format&fit=crop&q=80&w=800"
+                        alt="Hair Transformation 1" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Golden Balayage</span>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in-up delay-2">
+                    <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&q=80&w=800"
+                        alt="Hair Transformation 2" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Textured Bob</span>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in-up delay-3">
+                    <img src="https://images.unsplash.com/photo-1620331317316-16ce9a12c019?auto=format&fit=crop&q=80&w=800"
+                        alt="Hair Transformation 3" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Color Correction</span>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in-up delay-4">
+                    <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&q=80&w=800"
+                        alt="Hair Transformation 4" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Extensions Volume</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section">
+        <div class="container container-sm">
+            <div class="section-header text-center fade-in-up">
+                <h2 class="section-title">Client Experiences</h2>
+            </div>
+
+            <div class="testimonials-slider fade-in-up delay-1">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote">"An absolute sanctuary in the city. The attention to detail, from the ambient
+                        lighting to the masterful color execution, is unmatched. I leave feeling completely renewed."
+                    </p>
+                    <div class="client-info">
+                        <span class="client-name">Eleanor V.</span>
+                    </div>
+                </div>
+                <!-- Additional sliding testimonials could go here, relying on CSS snap for now -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Online Booking & Maps Split -->
+    <section id="booking" class="booking-section pt-0">
+        <div class="booking-grid">
+            <!-- Form Area -->
+            <div class="booking-form-area fade-in-up">
+                <h2 class="section-title">Request an Appointment</h2>
+                <p class="section-desc mb-4">Select your preferences below and our concierge will confirm your schedule.
+                </p>
+                <form class="luxury-form" onsubmit="event.preventDefault();">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="Jane Doe" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="+1 (555) 000-0000" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="jane@example.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Interested Service</label>
+                        <select id="service" required>
+                            <option value="" disabled selected>Select a Service</option>
+                            <option value="cut">Bespoke Cutting</option>
+                            <option value="color">Illuminating Color</option>
+                            <option value="bridal">Bridal Consultation</option>
+                            <option value="treatment">Revitalizing Therapy</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Preferred Date</label>
+                        <input type="date" id="date" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full mt-2">Submit Request</button>
+                </form>
+            </div>
+
+            <!-- Map Area -->
+            <div class="map-area fade-in-up delay-2">
+                <!-- Google Maps Embed Placeholder -->
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830869428!2d-74.119763973046!3d40.69766374874431!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY!5e0!3m2!1sen!2sus!4v1680000000000!5m2!1sen!2sus"
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Preview Strip -->
+    <section class="ig-strip">
+        <a href="#" class="ig-link">@lure_salon</a>
+        <div class="ig-grid">
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&q=80&w=400"
+                alt="Instagram Post 1" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1595476108010-b4d1f10d5e43?auto=format&fit=crop&q=80&w=400"
+                alt="Instagram Post 2" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&q=80&w=400"
+                alt="Instagram Post 3" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&q=80&w=400"
+                alt="Instagram Post 4" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&q=80&w=400"
+                alt="Instagram Post 5" loading="lazy" class="hide-mobile">
+            <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&q=80&w=400"
+                alt="Instagram Post 6" loading="lazy" class="hide-tablet">
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo">Lure.</a>
+                <p class="footer-desc">An exclusive sanctuary for transformative beauty and unparalleled elegance.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">In</a>
+                    <a href="#" aria-label="Facebook">Fb</a>
+                    <a href="#" aria-label="Pinterest">Pi</a>
+                </div>
+            </div>
+
+            <div class="footer-info">
+                <h4>Contact</h4>
+                <p>400 Luxury Avenue, Suite 10<br>New York, NY 10001</p>
+                <p class="mt-2"><a href="tel:+12125550199">+1 (212) 555-0199</a><br><a
+                        href="mailto:hello@luresalon.com">hello@luresalon.com</a></p>
+            </div>
+
+            <div class="footer-hours">
+                <h4>Hours</h4>
+                <ul>
+                    <li><span>Tue - Fri</span> <span>9:00 AM - 7:00 PM</span></li>
+                    <li><span>Saturday</span> <span>9:00 AM - 5:00 PM</span></li>
+                    <li><span>Sun - Mon</span> <span>Closed</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 Lure Salon. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div class="chat-widget" id="chat-widget">
+        <button class="chat-toggle" id="chat-toggle" aria-label="Open Chat">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+        </button>
+        <div class="chat-window" id="chat-window">
+            <div class="chat-header">
+                <h3>Lure Concierge</h3>
+                <button class="chat-close" id="chat-close" aria-label="Close Chat">&times;</button>
+            </div>
+            <div class="chat-body" id="chat-body">
+                <div class="chat-message bot">
+                    <div class="message-content">Hello! Welcome to Lure Salon. How can I assist you with your booking
+                        today?</div>
+                </div>
+            </div>
+            <div class="chat-footer">
+                <form id="chat-form" onsubmit="event.preventDefault();">
+                    <input type="text" id="chat-input" placeholder="Type a message..." required autocomplete="off">
+                    <button type="submit" class="chat-send" aria-label="Send Message">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main JS for interactions -->
+    <script>
+        // Navbar Scrolled State
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-nav-links a');
+
+        menuBtn.addEventListener('click', () => {
+            menuBtn.classList.toggle('active');
+            mobileMenu.classList.toggle('open');
+            document.body.classList.toggle('no-scroll');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menuBtn.classList.remove('active');
+                mobileMenu.classList.remove('open');
+                document.body.classList.remove('no-scroll');
+            });
+        });
+
+        // Intersection Observer for Fade-in Animations
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.15
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    // Optional: stop observing once animated
+                    // observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in-up').forEach(element => {
+            observer.observe(element);
+        });
+    </script>
+    <script src="chat.js"></script>
+</body>
+
+</html>
